@@ -64,9 +64,6 @@ Create a .env at the project root:
 # SQLite (default, simple)
 DATABASE_URL=sqlite:///./movies.db
 
-# Optional: Postgres (example)
-# DATABASE_URL=postgresql+psycopg://postgres:password@localhost:5432/movies
-
 # SQLAlchemy echo logs (True/False)
 SQLALCHEMY_ECHO=False
 
